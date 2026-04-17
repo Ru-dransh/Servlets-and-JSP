@@ -150,7 +150,7 @@ If you want to run all three parts under a single Tomcat instance:
 ## 👨‍💻 Author
 
 Nimbus Submission by
-Harsh Kumar
-23BCS13912
+Rudransh Tanmay
+23BCS13415
 3rd Year CSE Student
 Submitted for: *Web Application Development using Servlets & JSP*
